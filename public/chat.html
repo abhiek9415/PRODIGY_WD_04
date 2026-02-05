@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="chat-body">
+
+<div class="chat-container">
+
+    <!-- HEADER -->
+    <div class="chat-header">
+        <span id="chat-username"></span>
+    </div>
+
+    <!-- CHAT AREA -->
+    <div id="chat-box" class="chat-box"></div>
+
+    <!-- INPUT -->
+    <div class="chat-input">
+        <input id="to" placeholder="Send to username">
+        <input id="msg" placeholder="Type a message">
+        <button onclick="send()">➤</button>
+    </div>
+
+</div>
+
+<script src="client.js"></script>
+<script>
+    document.getElementById("chat-username").innerText =
+        "Logged in as: " + localStorage.getItem("user");
+</script>
+</body>
+</html>
